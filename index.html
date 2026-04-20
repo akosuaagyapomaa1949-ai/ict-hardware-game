@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ICT Hardware Challenge Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- WELCOME SCREEN -->
+<div class="start-screen" id="startScreen">
+
+<h1>ICT Hardware Challenge</h1>
+
+<div class="instructions">
+<h3>Game Instructions</h3>
+<ul>
+<li>Observe the hardware device displayed.</li>
+<li>Select the correct category.</li>
+<li>You have 30 seconds.</li>
+<li>Each correct answer earns a point.</li>
+</ul>
+</div>
+
+<input type="text" id="playerName" placeholder="Enter Student Name">
+<br>
+<button onclick="startGame()">Start Game</button>
+
+</div>
+
+
+<!-- GAME AREA -->
+<div class="game-container" id="gameContainer">
+
+<h2 id="playerDisplay"></h2>
+<h3 id="timer">Time: 30</h3>
+
+<img id="deviceImage">
+
+<h2 id="question"></h2>
+
+<div class="buttons">
+<button onclick="checkAnswer('Input', this)">Input</button>
+<button onclick="checkAnswer('Output', this)">Output</button>
+<button onclick="checkAnswer('Storage', this)">Storage</button>
+<button onclick="checkAnswer('Processing', this)">Processing</button>
+</div>
+
+<p id="feedback"></p>
+<p>Score: <span id="score">0</span></p>
+
+</div>
+
+
+<!-- END SCREEN -->
+<div class="end-screen" id="endScreen">
+<h1>🎉 Game Completed</h1>
+<p id="finalResult"></p>
+<button onclick="location.reload()">Try Again</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
